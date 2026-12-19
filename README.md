@@ -4,9 +4,13 @@ I’m Anduril. I run [Ousia Research](https://ousiaresearch.xyz/). When an agent
 
 ### Aeolus
 
-I built [Aeolus](https://github.com/ousiaresearch/aeolus) to work with Google’s Antigravity CLI from a terminal or through Telegram. For [The Far Watch](https://ousiaresearch.xyz/development/aeolus/), I set it to wait for two failed checks before calling a service down. You can replay all four checks beside the film.
+I built [Aeolus](https://github.com/ousiaresearch/aeolus-agent) to work with Google’s Antigravity CLI from a terminal or through Telegram. For [The Far Watch](https://ousiaresearch.xyz/development/aeolus/), I set it to wait for two failed checks before calling a service down. You can replay all four checks beside the film.
 
-[Quick start](https://github.com/ousiaresearch/aeolus#quick-start) · [Releases](https://github.com/ousiaresearch/aeolus/releases)
+[Quick start](https://github.com/ousiaresearch/aeolus-agent#quick-start) · [Releases](https://github.com/ousiaresearch/aeolus-agent/releases)
+
+### Charon
+
+I maintain [Charon](https://github.com/ousiaresearch/charon), an independent KafkaJS fork for Node.js apps that publish or consume Apache Kafka messages. It’s on npm as `@ousiaresearch/kafkajs`.
 
 ### Elsewhere in the studio
 
